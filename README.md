@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="scanner.svg" alt="Animated Glowing Line" width="100%" />
+</p>
+
 # Smart Home Monitor & Premises Security System
 
 A low-budget, real-time IoT home monitoring and security system built with **ESP32-C3**, **Firebase Realtime Database**, and a locally hosted **HTML / CSS / JS** dashboard.
