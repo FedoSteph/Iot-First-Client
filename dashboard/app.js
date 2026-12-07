@@ -2,10 +2,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/fireba
 import {getDatabase,ref,onValue,update,push} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBzI9l1vOoIpTzsYSbjZFPBwonYhBmg7Co",
-  authDomain: "transitguard-aa784.firebaseapp.com",
-  databaseURL: "https://transitguard-aa784-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "transitguard-aa784"
+
 };
 
 const app = initializeApp(firebaseConfig);
