@@ -9,10 +9,7 @@
 #define WIFI_PASSWORD "11111111"
 
 // firebase
-#define API_KEY       "AIzaSyBzI9l1vOoIpTzsYSbjZFPBwonYhBmg7Co"
-#define DATABASE_URL  "https://transitguard-aa784-default-rtdb.asia-southeast1.firebasedatabase.app/"
-#define USER_EMAIL    "vinudana@gmail.com"
-#define USER_PASSWORD "123456"
+
 
 // sensor pins
 #define DHT_PIN         2
