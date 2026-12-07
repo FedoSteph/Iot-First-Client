@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Home Monitor & Security</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>Smart Home Monitor</h1>
+      </div>
+    </header>
+
+    <section id="securityBanner" class="banner banner-secure">
+      <div class="banner-info">
+        <h2 id="entryStatusText">SECURE — No Entry Detected</h2>
+      </div>
+      <div class="banner-actions">
+        <button id="resetAlertBtn" class="btn btn-danger" style="display: none;">Reset Alert</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div id="tempCard" class="card">
+        <div class="card-label">Temperature</div>
+        <div class="card-value"><span id="tempValue">--</span><span class="unit">°C</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Humidity</div>
+        <div class="card-value"><span id="humValue">--</span><span class="unit">%</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Door</div>
+        <div id="doorValue" class="card-value status-text">--</div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Outside Motion</div>
+        <div id="outsideMotionValue" class="card-value status-text">--</div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Room Occupancy</div>
+        <div id="insideMotionValue" class="card-value status-text">--</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Recent Activity Log</h3>
+      <ul id="logsList" class="logs-list">
+        <li class="muted">No activity recorded yet.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
