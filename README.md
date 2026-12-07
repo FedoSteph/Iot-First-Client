@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&height=50&lines=Smart Home" alt="Hacker Typing" width="100%" />
-</p>
-<p align="center">
-  <img src="scanner.svg" alt="Animated Glowing Line" width="100%" />
-</p>
 
 
 # Smart Home Monitor & Premises Security System
